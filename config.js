@@ -20,6 +20,7 @@ module.exports = [
   {
     sport: "Rugby",
     teams: [
+      { name: "Seattle Seawolves", id: "289272", leagues: [rugby("289262")] },
       { name: "Leinster", id: "25924", leagues: [rugby("270557"), rugby("271937")] },
       { name: "Ireland (Rugby)", id: "3", leagues: [rugby("180659"), rugby("17567"), rugby("289234"), rugby("164205")] },
     ],
