@@ -5,6 +5,10 @@ const FILTERS = ["all", "final", "future"];
 let filter = "all";
 let sportFilter = localStorage.getItem("eggsport-sport") || "all";
 let teamFilter = localStorage.getItem("eggsport-team") || "all";
+if (teamFilter === "San Diego State Aztecs") {
+  teamFilter = "San Diego State Aztecs (Football)";
+  localStorage.setItem("eggsport-team", teamFilter);
+}
 if (!sessionStorage.getItem("eggsport-launched")) {
   sessionStorage.setItem("eggsport-launched", "true");
   window.setTimeout(() => $("splash").classList.add("hidden"), 5000);

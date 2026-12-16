@@ -27,13 +27,20 @@ module.exports = [
   },
   { sport: "Baseball", teams: [{ name: "Seattle Mariners", id: "12", leagues: [us("baseball/mlb", "MLB")] }] },
   { sport: "NBA", teams: [{ name: "Boston Celtics", id: "2", leagues: [us("basketball/nba", "NBA")] }] },
+  {
+    sport: "College Basketball",
+    teams: [
+      { name: "San Diego State Aztecs (Men's Basketball)", id: "21", leagues: [us("basketball/mens-college-basketball", "Men's College Basketball")] },
+      { name: "Nevada Wolf Pack (Women's Basketball)", id: "2440", leagues: [us("basketball/womens-college-basketball", "Women's College Basketball")] },
+    ],
+  },
   { sport: "NFL", teams: [{ name: "Seattle Seahawks", id: "26", leagues: [us("football/nfl", "NFL")] }] },
   { sport: "NHL", teams: [{ name: "Seattle Kraken", id: "124292", leagues: [us("hockey/nhl", "NHL")] }] },
   {
     sport: "College Football",
     teams: [
       { name: "Washington Huskies", id: "264", leagues: [us("football/college-football", "College Football")] },
-      { name: "San Diego State Aztecs", id: "21", leagues: [us("football/college-football", "College Football")] },
+      { name: "San Diego State Aztecs (Football)", id: "21", leagues: [us("football/college-football", "College Football")] },
     ],
   },
   {
